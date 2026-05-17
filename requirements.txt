@@ -1,0 +1,4 @@
+pytest
+coverage
+networkx
+matplotlib
